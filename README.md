@@ -5,7 +5,7 @@ Projeto de **réplica do site B7 Burger**, desenvolvido utilizando **HTML e CSS*
 ---
 
 ## 🔗 Demonstração
-👉 [https://SEUUSUARIO.github.io/b7-burger](https://devbia.github.io/b7-burger/)
+👉 https://devbia.github.io/b7-burger/
 
 ---
 
@@ -45,7 +45,7 @@ Não possui vínculo oficial com a marca B7 Burger.
 ## 🚀 Como executar o projeto
 1. Clone o repositório:
 ```bash
-[git clone https://github.com/SEUUSUARIO/b7-burger.git](https://github.com/devbia/b7-burger.git)
+[git clone (https://github.com/devbia/b7-burger.git)
 
 2. Abra o arquivo index.html no navegador.
 ---
